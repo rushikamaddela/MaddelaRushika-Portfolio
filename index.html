@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maddela Rushika | Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar matching dark-bluish tones */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0f172a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1e3a8a;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 selection:bg-blue-950 selection:text-white">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 rounded-lg bg-slate-900 flex items-center justify-center text-white font-bold text-lg">MR</div>
+                    <span class="font-bold text-slate-900 tracking-tight text-lg sm:text-xl">Maddela Rushika</span>
+                </div>
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-slate-600 hover:text-slate-900 font-medium transition-colors">About</a>
+                    <a href="#education" class="text-slate-600 hover:text-slate-900 font-medium transition-colors">Education</a>
+                    <a href="#skills" class="text-slate-600 hover:text-slate-900 font-medium transition-colors">Skills</a>
+                    <a href="#projects" class="text-slate-600 hover:text-slate-900 font-medium transition-colors">Projects</a>
+                    <a href="#achievements" class="text-slate-600 hover:text-slate-900 font-medium transition-colors">Achievements</a>
+                    <a href="#contact" class="px-4 py-2 bg-slate-900 hover:bg-blue-950 text-white font-medium rounded-lg transition-all text-sm shadow-sm">Contact Me</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobileMenuBtn" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus:outline-none">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1">
+            <a href="#about" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">About</a>
+            <a href="#education" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">Education</a>
+            <a href="#skills" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">Skills</a>
+            <a href="#projects" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">Projects</a>
+            <a href="#achievements" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">Achievements</a>
+            <a href="#contact" class="block w-full text-center px-3 py-2 rounded-lg text-base font-medium bg-slate-900 text-white hover:bg-blue-950">Contact Me</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITHOUT IMAGE PLACEHOLDER -->
+    <header id="about" class="py-16 md:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-6">
+                <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-semibold uppercase tracking-wider">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                    <span>Available for Opportunities</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-none">
+                    Maddela Rushika
+                </h1>
+                <p class="text-xl font-semibold text-blue-950">
+                    B.Tech in Computer Science & Engineering <br class="hidden sm:inline">
+                    <span class="text-slate-600 font-normal text-lg">(Specializing in Artificial Intelligence & Machine Learning)</span>
+                </p>
+                <p class="text-slate-600 leading-relaxed text-base sm:text-lg max-w-3xl">
+                    Motivated third-year student at Sreenidhi Institute of Science and Technology. Passionate about applying AI/ML algorithms and engineering practices to solve complex, real-world educational and societal challenges. 
+                </p>
+                
+                <!-- Quick Stats Badges -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 py-2 max-w-2xl">
+                    <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                        <div class="text-2xl font-bold text-slate-900">9.2</div>
+                        <div class="text-xs text-slate-500 font-medium">Academic CGPA</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                        <div class="text-2xl font-bold text-slate-900">SIH '25</div>
+                        <div class="text-xs text-slate-500 font-medium">Hackathon Competitor</div>
+                    </div>
+                    <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl col-span-2 sm:col-span-1">
+                        <div class="text-2xl font-bold text-slate-900">380/450</div>
+                        <div class="text-xs text-slate-500 font-medium">BITSAT Score</div>
+                    </div>
+                </div>
+
+                <!-- CTA & Socials -->
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-2">
+                    <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-xl text-white bg-slate-900 hover:bg-blue-950 transition-all shadow-md">
+                        <i data-lucide="mail" class="w-5 h-5 mr-2"></i> Get in Touch
+                    </a>
+                    <a href="#projects" class="inline-flex items-center justify-center px-6 py-3 border border-slate-200 text-base font-medium rounded-xl text-slate-700 bg-white hover:bg-slate-50 transition-all">
+                        View Work <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Connect Links -->
+                <div class="flex flex-wrap items-center gap-6 pt-4 text-slate-500">
+                    <a href="mailto:rushikamaddela2005@gmail.com" class="flex items-center hover:text-blue-950 transition-colors">
+                        <i data-lucide="mail" class="w-5 h-5 mr-1.5"></i>
+                        <span class="text-xs sm:text-sm font-medium">Email</span>
+                    </a>
+                    <a href="https://linkedin.com/in/rushikamaddela1717" target="_blank" class="flex items-center hover:text-blue-950 transition-colors">
+                        <i data-lucide="linkedin" class="w-5 h-5 mr-1.5"></i>
+                        <span class="text-xs sm:text-sm font-medium">LinkedIn</span>
+                    </a>
+                    <div class="flex items-center">
+                        <i data-lucide="map-pin" class="w-5 h-5 mr-1.5"></i>
+                        <span class="text-xs sm:text-sm font-medium text-slate-400">Telangana, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- CAREER OBJECTIVE & EDUCATION SECTION -->
+    <section id="education" class="py-16 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Career Objective Block -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1" class="bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Career Objective</h2>
+                    </div>
+                    <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-16 h-16 bg-slate-50 rounded-bl-3xl flex items-center justify-center">
+                            <i data-lucide="target" class="w-6 h-6 text-slate-800"></i>
+                        </div>
+                        <p class="text-slate-600 leading-relaxed text-base">
+                            Motivated third-year B.Tech student specializing in Artificial Intelligence and Machine Learning. Skilled in Python, Java, SQL, and problem-solving. Passionate about applying technology to solve real-world challenges and seeking opportunities to contribute to software development and AI-driven solutions while continuously enhancing technical expertise.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education Timeline Block -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Education Journey</h2>
+                    </div>
+
+                    <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+                        <div class="relative pl-8 border-l-2 border-slate-900">
+                            <!-- Bullet Icon -->
+                            <div class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-slate-900 border-4 border-white"></div>
+                            
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <h3 class="text-xl font-bold text-slate-900">Sreenidhi Institute of Science and Technology</h3>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-800 w-max">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5 mr-1"></i> 2024 – 2028
+                                </span>
+                            </div>
+                            
+                            <p class="text-slate-700 font-medium mt-1">Bachelor of Technology (B.Tech)</p>
+                            <p class="text-sm text-slate-500 font-semibold uppercase tracking-wider mt-0.5">Computer Science and Engineering (Artificial Intelligence & Machine Learning)</p>
+                            
+                            <!-- Academic Details Card inside timeline -->
+                            <div class="mt-4 p-4 bg-slate-50 border border-slate-200 rounded-xl flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <div class="p-2 bg-slate-900 text-white rounded-lg">
+                                        <i data-lucide="award" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs text-slate-500 font-semibold uppercase tracking-wider">Current Score</div>
+                                        <div class="text-sm font-bold text-slate-900">Cumulative GPA (CGPA)</div>
+                                    </div>
+                                </div>
+                                <div class="text-right">
+                                    <span class="text-xl font-extrabold text-blue-950">9.2</span>
+                                    <span class="text-xs text-slate-400">/ 10.0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Technical Toolkit</h2>
+                <p class="text-slate-600">A filterable overview of core programming languages, concepts, platforms, and methodologies acquired throughout academic and practical training.</p>
+                
+                <!-- Skill Tabs Controller -->
+                <div class="flex flex-wrap justify-center gap-2 pt-4">
+                    <button onclick="filterSkills('all')" id="tab-all" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-900 text-white shadow transition-all">All Skills</button>
+                    <button onclick="filterSkills('languages')" id="tab-languages" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Languages</button>
+                    <button onclick="filterSkills('core')" id="tab-core" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Core Concepts</button>
+                    <button onclick="filterSkills('databases')" id="tab-databases" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Databases</button>
+                    <button onclick="filterSkills('tools')" id="tab-tools" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Tools & Platforms</button>
+                    <button onclick="filterSkills('soft')" id="tab-soft" class="skill-tab-btn px-4 py-2 text-sm font-semibold rounded-lg bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all">Soft Skills</button>
+                </div>
+            </div>
+
+            <!-- Skills Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Languages Category Card -->
+                <div class="skill-card bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all shadow-sm flex flex-col justify-between" data-category="languages">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-2 rounded-lg bg-slate-900 text-white"><i data-lucide="code-2" class="w-6 h-6"></i></span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Languages</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Programming Languages</h3>
+                        <p class="text-sm text-slate-500 mb-4">Foundation blocks utilized for engineering computational algorithms, object-oriented solutions, and complex queries.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg flex items-center"><span class="w-2 h-2 rounded-full bg-blue-900 mr-1.5"></span>Python</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg flex items-center"><span class="w-2 h-2 rounded-full bg-blue-900 mr-1.5"></span>Java</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg flex items-center"><span class="w-2 h-2 rounded-full bg-blue-900 mr-1.5"></span>C</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg flex items-center"><span class="w-2 h-2 rounded-full bg-blue-900 mr-1.5"></span>SQL</span>
+                    </div>
+                </div>
+
+                <!-- Core Concepts Category Card -->
+                <div class="skill-card bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all shadow-sm flex flex-col justify-between" data-category="core">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-2 rounded-lg bg-slate-900 text-white"><i data-lucide="brain" class="w-6 h-6"></i></span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Core</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Core Computer Science</h3>
+                        <p class="text-sm text-slate-500 mb-4">Fundamental pillars of structured algorithms, structured program execution, logic build-ups, and analysis.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Data Structures</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Algorithms (DSA)</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Object-Oriented Programming (OOP)</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Problem Solving</span>
+                    </div>
+                </div>
+
+                <!-- Databases Category Card -->
+                <div class="skill-card bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all shadow-sm flex flex-col justify-between" data-category="databases">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-2 rounded-lg bg-slate-900 text-white"><i data-lucide="database" class="w-6 h-6"></i></span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Databases</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Data & Storage</h3>
+                        <p class="text-sm text-slate-500 mb-4">Relational databases and storage engines designed for managing relational frameworks and data processing pipelines.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">MySQL</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Database Management Systems</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">DBMS Concepts</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms Card -->
+                <div class="skill-card bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all shadow-sm flex flex-col justify-between" data-category="tools">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-2 rounded-lg bg-slate-900 text-white"><i data-lucide="cpu" class="w-6 h-6"></i></span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Tools</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Tools & Environments</h3>
+                        <p class="text-sm text-slate-500 mb-4">Professional software environments used for code editing, content designing, analysis, and version tracking.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg flex items-center"><i data-lucide="git-branch" class="w-3.5 h-3.5 mr-1 text-slate-600"></i>GitHub</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">VS Code</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Canva Design</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">MS Excel</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">MS Word</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">PowerPoint</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills Card -->
+                <div class="skill-card bg-slate-50 p-6 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all shadow-sm flex flex-col justify-between" data-category="soft">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="p-2 rounded-lg bg-slate-900 text-white"><i data-lucide="users-2" class="w-6 h-6"></i></span>
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Power Skills</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Interpersonal & Soft Skills</h3>
+                        <p class="text-sm text-slate-500 mb-4">Collaborative strengths enabling effective team management, program delivery, and agile adaptation.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Communication</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Teamwork</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Leadership</span>
+                        <span class="px-3 py-1.5 bg-white border border-slate-200 text-slate-800 text-xs font-bold rounded-lg">Adaptability</span>
+                    </div>
+                </div>
+
+                <!-- Extra Dynamic Info: Mini Self-Assessment -->
+                <div class="skill-card bg-slate-900 text-white p-6 rounded-2xl border border-slate-800 shadow-lg flex flex-col justify-between" data-category="all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Highlights</span>
+                            <span class="p-1 px-2.5 rounded bg-blue-950 text-white text-[10px] font-bold tracking-wider">ACTIVE LEARN</span>
+                        </div>
+                        <h3 class="text-lg font-bold mb-2">Continuous Upskilling</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed mb-4">Currently diving deep into Advanced ML libraries, Neural Networks, and Generative AI patterns to bridge current academic modules with production architectures.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800 flex justify-between items-center text-xs text-slate-400">
+                        <span>Updated: June 2026</span>
+                        <span class="flex items-center text-white font-semibold">
+                            AI & ML Focus <i data-lucide="check-circle" class="w-4 h-4 ml-1 text-green-400"></i>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CODING PROFILES & INTERACTIVE CHALLENGE COUNTER -->
+    <section class="py-16 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Practice Narrative -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Coding Profiles</h2>
+                    </div>
+                    <p class="text-slate-600 leading-relaxed text-base sm:text-lg">
+                        Active problem solver on competitive platforms. Maintaining code standard practices, logical execution models, and structural evaluations by practicing Data Structures, Algorithms, and logical flows.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-3 p-3 bg-white border border-slate-200 rounded-xl">
+                            <span class="p-2 bg-yellow-50 rounded-lg text-yellow-600 font-bold text-sm">LC</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">LeetCode Solver</h4>
+                                <p class="text-xs text-slate-500">Regular practitioner of intermediate-hard algorithms.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 p-3 bg-white border border-slate-200 rounded-xl">
+                            <span class="p-2 bg-red-50 rounded-lg text-red-600 font-bold text-sm">CC</span>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">CodeChef Member</h4>
+                                <p class="text-xs text-slate-500">Consistently targeting logic constraints under pressure.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Practice Tracker Element (Highly Relevant Visual Component) -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-md space-y-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-100 pb-4 gap-4">
+                            <div>
+                                <h3 class="text-lg font-extrabold text-slate-900">Interactive Coding Tracker</h3>
+                                <p class="text-xs text-slate-500">Log and visualization model of practiced problem statistics.</p>
+                            </div>
+                            <div class="flex space-x-2">
+                                <button onclick="selectTrackerPlatform('leetcode')" id="trackBtn-lc" class="px-3 py-1 rounded bg-slate-900 text-white text-xs font-bold transition-all">LeetCode</button>
+                                <button onclick="selectTrackerPlatform('codechef')" id="trackBtn-cc" class="px-3 py-1 rounded bg-slate-100 text-slate-600 text-xs font-bold transition-all">CodeChef</button>
+                            </div>
+                        </div>
+
+                        <!-- Data Visualizer -->
+                        <div id="trackerVisualizer" class="space-y-6">
+                            <!-- Platform Specific Dynamic Area -->
+                            <div>
+                                <div class="flex justify-between items-center text-sm font-semibold mb-2">
+                                    <span class="text-slate-600">Total Solved Problems</span>
+                                    <span id="trackerTotalText" class="text-slate-900 font-extrabold">250+</span>
+                                </div>
+                                <div class="w-full bg-slate-100 rounded-full h-3 overflow-hidden">
+                                    <div id="trackerProgress" class="bg-slate-900 h-full rounded-full transition-all duration-500" style="width: 75%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-4 text-center">
+                                <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                                    <div id="diffEasy" class="text-lg font-extrabold text-green-600">120</div>
+                                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Easy</div>
+                                </div>
+                                <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                                    <div id="diffMedium" class="text-lg font-extrabold text-amber-600">100</div>
+                                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Medium</div>
+                                </div>
+                                <div class="p-3 bg-slate-50 border border-slate-200 rounded-xl">
+                                    <div id="diffHard" class="text-lg font-extrabold text-red-600">30</div>
+                                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Hard</div>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Button to Increment Solved Problems Locally (Demonstrating custom touch interactive logic) -->
+                            <div class="bg-slate-50 p-4 border border-dashed border-slate-300 rounded-xl flex items-center justify-between">
+                                <div class="space-y-0.5">
+                                    <div class="text-xs font-bold text-slate-900">Interactive practice test:</div>
+                                    <div class="text-[10px] text-slate-500">Simulate adding an automated solution solver count.</div>
+                                </div>
+                                <button onclick="incrementSolvedCount()" class="p-2 bg-slate-900 hover:bg-blue-950 text-white rounded-lg transition-colors flex items-center text-xs font-bold">
+                                    <i data-lucide="plus" class="w-4 h-4 mr-1"></i> Add Solved
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION (FEATURED SMART INDIA HACKATHON FOCUS) -->
+    <section id="projects" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">Key Projects</h2>
+                    </div>
+                    <p class="text-slate-600 max-w-2xl">A closer look at key technical conceptualization models designed during hackathons and engineering sprints.</p>
+                </div>
+                <div class="flex items-center space-x-2 bg-slate-100 p-1.5 rounded-lg border border-slate-200 w-max">
+                    <span class="px-3 py-1 text-xs font-bold bg-white text-slate-900 rounded shadow-sm">All Highlights</span>
+                </div>
+            </div>
+
+            <!-- Main Featured Project Card - Smart India Hackathon 2025 -->
+            <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-sm flex flex-col lg:flex-row">
+                
+                <!-- Project Visual Representation Block (No gradients - Dark Bluish Solid Panels & Layout) -->
+                <div class="lg:w-2/5 bg-slate-900 p-8 flex flex-col justify-between text-white border-r border-slate-200">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center space-x-2 bg-slate-800 text-blue-200 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                            <i data-lucide="trophy" class="w-3.5 h-3.5 mr-1.5 text-yellow-400"></i> Smart India Hackathon 2025
+                        </div>
+                        <div>
+                            <h3 class="text-2xl sm:text-3xl font-extrabold leading-tight">Gamified Learning Platform for Rural Education</h3>
+                            <p class="text-slate-400 mt-2 text-sm">Empowering students across underserved and remote areas through competitive interactive gamification.</p>
+                        </div>
+                    </div>
+
+                    <!-- Tech Tags inside left pane -->
+                    <div class="pt-8 space-y-4">
+                        <div class="text-xs text-slate-500 font-bold uppercase tracking-wider">Core Architecture focus</div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2 py-1 bg-slate-800 rounded text-xs font-semibold">NCERT Curriculum Map</span>
+                            <span class="px-2 py-1 bg-slate-800 rounded text-xs font-semibold">User Experience (UX)</span>
+                            <span class="px-2 py-1 bg-slate-800 rounded text-xs font-semibold">Gamified Badging Engine</span>
+                            <span class="px-2 py-1 bg-slate-800 rounded text-xs font-semibold">Scale Strategy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Breakdown / Detail list -->
+                <div class="lg:w-3/5 p-8 sm:p-10 space-y-6">
+                    <h4 class="text-lg font-extrabold text-slate-900 border-b border-slate-200 pb-3">Project Roles & Technical Implementations</h4>
+                    
+                    <ul class="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+                        <li class="flex items-start">
+                            <span class="p-1 bg-slate-900 text-white rounded mt-1 mr-3 flex-shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </span>
+                            <span>
+                                <strong>Multidisciplinary Collaboration:</strong> Conceptualized and designed an advanced gamified platform aimed directly at boosting overall accessibility ratios for rural student setups.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="p-1 bg-slate-900 text-white rounded mt-1 mr-3 flex-shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </span>
+                            <span>
+                                <strong>Curriculum Alignment:</strong> Formulated comprehensive structured interactive learning pathways strictly aligned with the standard NCERT system for Mathematics, Physics, and Biology.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="p-1 bg-slate-900 text-white rounded mt-1 mr-3 flex-shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </span>
+                            <span>
+                                <strong>Retention Mechanics:</strong> Implemented responsive elements including gamified badges, quizzes, progression indicators, and milestone tracking.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="p-1 bg-slate-900 text-white rounded mt-1 mr-3 flex-shrink-0">
+                                <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </span>
+                            <span>
+                                <strong>Full Lifecycle Support:</strong> Handled extensive requirements analysis, solution layout, documentation flows, and core presentation execution during high-stakes evaluations at SIH 2025.
+                            </span>
+                        </li>
+                    </ul>
+
+                    <div class="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between text-xs text-slate-400 gap-2">
+                        <span>Project Scope: Conceptualized for Smart India Hackathon</span>
+                        <span class="text-slate-900 font-bold flex items-center">
+                            Rural Impact Focused <i data-lucide="heart" class="w-4 h-4 ml-1 text-red-500 fill-red-500"></i>
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP & EXTRACURRICULAR ACTIVITIES (JOINT DOUBLE PANEL) -->
+    <section class="py-16 bg-slate-100 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Leadership & Community Involvement -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Community & Leadership</h2>
+                    </div>
+                    <p class="text-slate-600">Active engineering leadership roles, peer learning loops, and core skill development drives.</p>
+
+                    <div class="space-y-4">
+                        <!-- Being Zero Card -->
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm relative overflow-hidden">
+                            <div class="absolute right-4 top-4 text-slate-100 font-extrabold text-5xl">BZ</div>
+                            <h3 class="text-lg font-bold text-slate-900">Being Zero Member</h3>
+                            <p class="text-xs text-slate-500 mb-4">Active Peer-learning Developer Network</p>
+                            <ul class="space-y-2 text-sm text-slate-600">
+                                <li class="flex items-center">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-slate-900 mr-2 flex-shrink-0"></i>
+                                    Participating continuously in active structured programming practices.
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-slate-900 mr-2 flex-shrink-0"></i>
+                                    Leading peer-to-peer discussions on architectural algorithms.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Skill Dev Card -->
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h3 class="text-lg font-bold text-slate-900">Skill-Development Initiatives</h3>
+                            <p class="text-xs text-slate-500 mb-4">Community outreach programs</p>
+                            <p class="text-sm text-slate-600">
+                                Collaborative coordination alongside peers to run localized tech enablement modules and interactive practice sessions for incoming students.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Extracurricular Activities -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Beyond Academics</h2>
+                    </div>
+                    <p class="text-slate-600">Fostering discipline, performance strategies, and active physical teamwork qualities.</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <!-- NCC Cadet Card -->
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between text-center sm:text-left">
+                            <div class="mx-auto sm:mx-0 p-3 bg-slate-900 text-white rounded-xl w-max">
+                                <i data-lucide="shield" class="w-6 h-6"></i>
+                            </div>
+                            <div class="mt-4">
+                                <h3 class="font-bold text-slate-900 text-sm">NCC Cadet</h3>
+                                <p class="text-xs text-slate-500 mt-1">Discipline, leadership, and national physical drill orientations.</p>
+                            </div>
+                        </div>
+
+                        <!-- Badminton Player -->
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between text-center sm:text-left">
+                            <div class="mx-auto sm:mx-0 p-3 bg-slate-900 text-white rounded-xl w-max">
+                                <i data-lucide="activity" class="w-6 h-6"></i>
+                            </div>
+                            <div class="mt-4">
+                                <h3 class="font-bold text-slate-900 text-sm">Badminton</h3>
+                                <p class="text-xs text-slate-500 mt-1">Single & Double tactical competitive team games.</p>
+                            </div>
+                        </div>
+
+                        <!-- Kabaddi Player -->
+                        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between text-center sm:text-left">
+                            <div class="mx-auto sm:mx-0 p-3 bg-slate-900 text-white rounded-xl w-max">
+                                <i data-lucide="swords" class="w-6 h-6"></i>
+                            </div>
+                            <div class="mt-4">
+                                <h3 class="font-bold text-slate-900 text-sm">Kabaddi</h3>
+                                <p class="text-xs text-slate-500 mt-1">Team strategy, mental reaction speeds, and coordination.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS SECTION -->
+    <section id="achievements" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Achievements Left Side (Filterable Listing) -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Key Milestones</h2>
+                    </div>
+                    <p class="text-slate-600">Verifiably validated academic performance highlights, competitive coding scores, and team results.</p>
+
+                    <!-- Achievements Cards Group -->
+                    <div class="space-y-3">
+                        <!-- Achievement 1 -->
+                        <div class="flex items-center space-x-4 p-4 bg-slate-50 border border-slate-200 rounded-xl hover:bg-slate-100 transition-colors">
+                            <div class="p-2.5 bg-slate-900 text-white rounded-lg flex-shrink-0">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Aptitude Standard</span>
+                                <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mt-0.5">Scored 380/450 in BITSAT (2024)</h4>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 2 -->
+                        <div class="flex items-center space-x-4 p-4 bg-slate-50 border border-slate-200 rounded-xl hover:bg-slate-100 transition-colors">
+                            <div class="p-2.5 bg-slate-900 text-white rounded-lg flex-shrink-0">
+                                <i data-lucide="book-open" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Academic Excellence</span>
+                                <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mt-0.5">Maintained strong record with 9.2 Cumulative CGPA</h4>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 3 -->
+                        <div class="flex items-center space-x-4 p-4 bg-slate-50 border border-slate-200 rounded-xl hover:bg-slate-100 transition-colors">
+                            <div class="p-2.5 bg-slate-900 text-white rounded-lg flex-shrink-0">
+                                <i data-lucide="lightbulb" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Innovation Delivery</span>
+                                <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mt-0.5">Designed innovative solutions at Smart India Hackathon '25</h4>
+                            </div>
+                        </div>
+
+                        <!-- Achievement 4 -->
+                        <div class="flex items-center space-x-4 p-4 bg-slate-50 border border-slate-200 rounded-xl hover:bg-slate-100 transition-colors">
+                            <div class="p-2.5 bg-slate-900 text-white rounded-lg flex-shrink-0">
+                                <i data-lucide="terminal" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Logic Practice</span>
+                                <h4 class="font-extrabold text-slate-900 text-sm sm:text-base mt-0.5">Consistent problem solving across LeetCode & CodeChef</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications Right Side (Dynamic Tab List) -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-10 h-1 bg-slate-900"></div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Certifications</h2>
+                    </div>
+                    <p class="text-slate-600">Verifiably validated additional technical specializations earned outside of academic classes.</p>
+
+                    <div class="space-y-4">
+                        <!-- Certification List -->
+                        <div class="space-y-3">
+                            <!-- Cert 1 -->
+                            <div class="p-5 bg-slate-900 text-white rounded-2xl border border-slate-800 space-y-3">
+                                <div class="flex justify-between items-start">
+                                    <div class="p-1.5 bg-slate-800 rounded text-slate-300">
+                                        <i data-lucide="binary" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold bg-slate-800 text-slate-300 px-2 py-0.5 rounded uppercase tracking-wider">Specialized</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-base">Virtual Internship in Artificial Intelligence and Machine Learning</h4>
+                                    <p class="text-xs text-slate-400 mt-1">Explored practical implementation pathways for model processing and feature engineering frameworks.</p>
+                                </div>
+                            </div>
+
+                            <!-- Cert 2 -->
+                            <div class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all space-y-3">
+                                <div class="flex justify-between items-start">
+                                    <div class="p-1.5 bg-slate-200 rounded text-slate-700">
+                                        <i data-lucide="database" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold bg-slate-200 text-slate-700 px-2 py-0.5 rounded uppercase tracking-wider">Data Focus</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-base text-slate-900">Virtual Internship in SQL & DBMS</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Covered relational system structuring, performance queries, indices management, and active indexing.</p>
+                                </div>
+                            </div>
+
+                            <!-- Cert 3 -->
+                            <div class="p-5 bg-slate-50 rounded-2xl border border-slate-200 hover:border-slate-300 transition-all space-y-3">
+                                <div class="flex justify-between items-start">
+                                    <div class="p-1.5 bg-slate-200 rounded text-slate-700">
+                                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                                    </div>
+                                    <span class="text-[10px] font-bold bg-slate-200 text-slate-700 px-2 py-0.5 rounded uppercase tracking-wider">AI Innovation</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-base text-slate-900">Generative AI and Prompt Engineering Workshop</h4>
+                                    <p class="text-xs text-slate-500 mt-1">Studied transformer topologies, modern LLM architecture integration, and engineering robust textual instructions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION WITH LOCAL PERSISTENCE AND ZERO-ALERT UX MODAL -->
+    <section id="contact" class="py-16 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                
+                <!-- Left Details Area -->
+                <div class="md:col-span-5 bg-slate-900 text-white p-8 sm:p-10 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Let's Connect</h2>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Looking to collaborate on active projects, discuss potential technical roles, or request professional academic inquiries? Send a message directly.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4 pt-8">
+                        <div class="flex items-center space-x-3 text-slate-300">
+                            <i data-lucide="mail" class="w-5 h-5 flex-shrink-0"></i>
+                            <span class="text-xs sm:text-sm">rushikamaddela2005@gmail.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-slate-300">
+                            <i data-lucide="linkedin" class="w-5 h-5 flex-shrink-0"></i>
+                            <span class="text-xs sm:text-sm">linkedin.com/in/rushikamaddela1717</span>
+                        </div>
+                    </div>
+
+                    <p class="text-[10px] text-slate-500 pt-8">
+                        &copy; 2026 Maddela Rushika. <br>Designed for web standard browsers.
+                    </p>
+                </div>
+
+                <!-- Contact Form Area -->
+                <div class="md:col-span-7 p-8 sm:p-10 relative">
+                    
+                    <!-- Submission Success Notification Element (Zero alert target) -->
+                    <div id="contactFormSuccess" class="hidden absolute inset-0 bg-white p-8 sm:p-10 flex flex-col items-center justify-center text-center space-y-4 z-10 transition-all">
+                        <div class="p-3 bg-slate-900 text-white rounded-full">
+                            <i data-lucide="check" class="w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-slate-900">Message Dispatched!</h3>
+                        <p class="text-slate-500 text-sm max-w-sm">
+                            Thank you for reaching out. Your simulation message is successfully compiled. Maddela will get in touch soon!
+                        </p>
+                        <button onclick="resetContactForm()" class="px-5 py-2 border border-slate-200 hover:bg-slate-50 text-slate-700 font-semibold rounded-lg text-xs transition-colors">
+                            Send Another Message
+                        </button>
+                    </div>
+
+                    <form id="portfolioContactForm" onsubmit="submitPortfolioContactForm(event)" class="space-y-4">
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Your Name</label>
+                            <input type="text" id="contactName" required placeholder="eg., Alex Carter" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:border-slate-900 transition-colors">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Email Address</label>
+                            <input type="email" id="contactEmail" required placeholder="eg., alex@company.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:border-slate-900 transition-colors">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Message Details</label>
+                            <textarea id="contactMessage" rows="4" required placeholder="Type your context here..." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-slate-900 text-sm focus:outline-none focus:border-slate-900 transition-colors resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-3 px-6 bg-slate-900 hover:bg-blue-950 text-white font-semibold rounded-xl text-sm tracking-wide shadow-md hover:shadow-lg transition-all flex items-center justify-center">
+                            Submit Inquiry <i data-lucide="send" class="w-4 h-4 ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 bg-white border-t border-slate-200 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:rushikamaddela2005@gmail.com" class="p-2 bg-slate-100 hover:bg-slate-900 hover:text-white rounded-lg text-slate-600 transition-colors">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                </a>
+                <a href="https://linkedin.com/in/rushikamaddela1717" target="_blank" class="p-2 bg-slate-100 hover:bg-slate-900 hover:text-white rounded-lg text-slate-600 transition-colors">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                </a>
+            </div>
+            <p class="text-xs text-slate-400">
+                &copy; 2026 Maddela Rushika. Maintained with professional student dedication.
+            </p>
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="p-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-500 text-xs inline-flex items-center">
+                Back to Top <i data-lucide="chevron-up" class="w-4 h-4 ml-1"></i>
+            </button>
+        </div>
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script>
+        // Initialize Lucide Icons on load
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            
+            // Mobile Menu Toggle logic
+            const menuBtn = document.getElementById('mobileMenuBtn');
+            const menu = document.getElementById('mobileMenu');
+            if(menuBtn && menu) {
+                menuBtn.addEventListener('click', () => {
+                    menu.classList.toggle('hidden');
+                });
+            }
+        });
+
+        // 2. Technical Skill Interactive Category Filter
+        function filterSkills(category) {
+            // Update tabs state
+            const tabs = document.querySelectorAll('.skill-tab-btn');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-slate-900', 'text-white', 'shadow');
+                tab.classList.add('bg-slate-100', 'text-slate-600');
+            });
+
+            const activeTab = document.getElementById('tab-' + category);
+            if(activeTab) {
+                activeTab.classList.remove('bg-slate-100', 'text-slate-600');
+                activeTab.classList.add('bg-slate-900', 'text-white', 'shadow');
+            }
+
+            // Filter actual cards
+            const cards = document.querySelectorAll('.skill-card');
+            cards.forEach(card => {
+                const cardCat = card.getAttribute('data-category');
+                if (category === 'all') {
+                    card.classList.remove('hidden');
+                } else if (cardCat === category || cardCat === 'all') {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // 3. Coding Tracker Platform selector
+        let currentPlatform = 'leetcode';
+        let solvedCounts = {
+            leetcode: { total: "250+", easy: 120, medium: 100, hard: 30, pct: 75 },
+            codechef: { total: "180+", easy: 90, medium: 70, hard: 20, pct: 58 }
+        };
+
+        function selectTrackerPlatform(platform) {
+            currentPlatform = platform;
+            
+            // Reset active tabs style
+            document.getElementById('trackBtn-lc').className = 'px-3 py-1 rounded text-xs font-bold transition-all bg-slate-100 text-slate-600';
+            document.getElementById('trackBtn-cc').className = 'px-3 py-1 rounded text-xs font-bold transition-all bg-slate-100 text-slate-600';
+
+            const activeBtn = platform === 'leetcode' ? 'trackBtn-lc' : 'trackBtn-cc';
+            document.getElementById(activeBtn).className = 'px-3 py-1 rounded text-xs font-bold transition-all bg-slate-900 text-white shadow';
+
+            // Update DOM Values
+            updateTrackerDOM();
+        }
+
+        function updateTrackerDOM() {
+            const stats = solvedCounts[currentPlatform];
+            document.getElementById('trackerTotalText').textContent = stats.total;
+            document.getElementById('trackerProgress').style.width = stats.pct + '%';
+            document.getElementById('diffEasy').textContent = stats.easy;
+            document.getElementById('diffMedium').textContent = stats.medium;
+            document.getElementById('diffHard').textContent = stats.hard;
+        }
+
+        // Add increment mechanism (Simulation target)
+        function incrementSolvedCount() {
+            solvedCounts[currentPlatform].easy += 1;
+            const updatedTotal = solvedCounts[currentPlatform].easy + solvedCounts[currentPlatform].medium + solvedCounts[currentPlatform].hard;
+            solvedCounts[currentPlatform].total = updatedTotal + '+';
+            solvedCounts[currentPlatform].pct = Math.min(100, Math.floor((updatedTotal / 300) * 100));
+            updateTrackerDOM();
+        }
+
+        // 4. Contact Form Simulation (Without Alert)
+        function submitPortfolioContactForm(event) {
+            event.preventDefault();
+            
+            // Fetch values (We could process them locally if needed)
+            const nameVal = document.getElementById('contactName').value;
+            const emailVal = document.getElementById('contactEmail').value;
+            const messageVal = document.getElementById('contactMessage').value;
+
+            if(nameVal && emailVal && messageVal) {
+                // Show dynamic Success Panel
+                const successPanel = document.getElementById('contactFormSuccess');
+                if(successPanel) {
+                    successPanel.classList.remove('hidden');
+                }
+            }
+        }
+
+        function resetContactForm() {
+            // Reset fields
+            document.getElementById('portfolioContactForm').reset();
+            // Hide Success Screen
+            const successPanel = document.getElementById('contactFormSuccess');
+            if(successPanel) {
+                successPanel.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
